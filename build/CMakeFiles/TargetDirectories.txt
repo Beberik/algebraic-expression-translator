@@ -1,0 +1,6 @@
+C:/CARDS/calculator/build/CMakeFiles/ALL_BUILD.dir
+C:/CARDS/calculator/build/CMakeFiles/ZERO_CHECK.dir
+C:/CARDS/calculator/build/include/CMakeFiles/translator.dir
+C:/CARDS/calculator/build/samples/CMakeFiles/sample_translator.dir
+C:/CARDS/calculator/build/gtest/CMakeFiles/gtest.dir
+C:/CARDS/calculator/build/test/CMakeFiles/test_translator.dir

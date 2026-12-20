@@ -1,0 +1,69 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ALL_BUILD", "ALL_BUILD.vcxproj", "{E3BE9F44-C91F-3A1E-A2BF-FDE08C36117F}"
+	ProjectSection(ProjectDependencies) = postProject
+		{1812BD00-26EA-3041-9F05-F4EBD34D436A} = {1812BD00-26EA-3041-9F05-F4EBD34D436A}
+		{C906FE04-875C-391A-85E3-376C01FAD1EF} = {C906FE04-875C-391A-85E3-376C01FAD1EF}
+		{3EF24106-D116-30B8-A70D-F7C80F3DB7B3} = {3EF24106-D116-30B8-A70D-F7C80F3DB7B3}
+		{6955CE12-F1E5-308E-9BBF-4F761ACCEC63} = {6955CE12-F1E5-308E-9BBF-4F761ACCEC63}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ZERO_CHECK", "ZERO_CHECK.vcxproj", "{1812BD00-26EA-3041-9F05-F4EBD34D436A}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "gtest", "gtest\gtest.vcxproj", "{C906FE04-875C-391A-85E3-376C01FAD1EF}"
+	ProjectSection(ProjectDependencies) = postProject
+		{1812BD00-26EA-3041-9F05-F4EBD34D436A} = {1812BD00-26EA-3041-9F05-F4EBD34D436A}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "sample_translator", "samples\sample_translator.vcxproj", "{3EF24106-D116-30B8-A70D-F7C80F3DB7B3}"
+	ProjectSection(ProjectDependencies) = postProject
+		{1812BD00-26EA-3041-9F05-F4EBD34D436A} = {1812BD00-26EA-3041-9F05-F4EBD34D436A}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "test_translator", "test\test_translator.vcxproj", "{6955CE12-F1E5-308E-9BBF-4F761ACCEC63}"
+	ProjectSection(ProjectDependencies) = postProject
+		{1812BD00-26EA-3041-9F05-F4EBD34D436A} = {1812BD00-26EA-3041-9F05-F4EBD34D436A}
+		{C906FE04-875C-391A-85E3-376C01FAD1EF} = {C906FE04-875C-391A-85E3-376C01FAD1EF}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "translator", "include\translator.vcxproj", "{18D0F16A-5278-34AA-9DDF-E01AA13EBD84}"
+	ProjectSection(ProjectDependencies) = postProject
+		{1812BD00-26EA-3041-9F05-F4EBD34D436A} = {1812BD00-26EA-3041-9F05-F4EBD34D436A}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E3BE9F44-C91F-3A1E-A2BF-FDE08C36117F}.Debug|x64.ActiveCfg = Debug|x64
+		{E3BE9F44-C91F-3A1E-A2BF-FDE08C36117F}.Release|x64.ActiveCfg = Release|x64
+		{1812BD00-26EA-3041-9F05-F4EBD34D436A}.Debug|x64.ActiveCfg = Debug|x64
+		{1812BD00-26EA-3041-9F05-F4EBD34D436A}.Debug|x64.Build.0 = Debug|x64
+		{1812BD00-26EA-3041-9F05-F4EBD34D436A}.Release|x64.ActiveCfg = Release|x64
+		{1812BD00-26EA-3041-9F05-F4EBD34D436A}.Release|x64.Build.0 = Release|x64
+		{C906FE04-875C-391A-85E3-376C01FAD1EF}.Debug|x64.ActiveCfg = Debug|x64
+		{C906FE04-875C-391A-85E3-376C01FAD1EF}.Debug|x64.Build.0 = Debug|x64
+		{C906FE04-875C-391A-85E3-376C01FAD1EF}.Release|x64.ActiveCfg = Release|x64
+		{C906FE04-875C-391A-85E3-376C01FAD1EF}.Release|x64.Build.0 = Release|x64
+		{3EF24106-D116-30B8-A70D-F7C80F3DB7B3}.Debug|x64.ActiveCfg = Debug|x64
+		{3EF24106-D116-30B8-A70D-F7C80F3DB7B3}.Debug|x64.Build.0 = Debug|x64
+		{3EF24106-D116-30B8-A70D-F7C80F3DB7B3}.Release|x64.ActiveCfg = Release|x64
+		{3EF24106-D116-30B8-A70D-F7C80F3DB7B3}.Release|x64.Build.0 = Release|x64
+		{6955CE12-F1E5-308E-9BBF-4F761ACCEC63}.Debug|x64.ActiveCfg = Debug|x64
+		{6955CE12-F1E5-308E-9BBF-4F761ACCEC63}.Debug|x64.Build.0 = Debug|x64
+		{6955CE12-F1E5-308E-9BBF-4F761ACCEC63}.Release|x64.ActiveCfg = Release|x64
+		{6955CE12-F1E5-308E-9BBF-4F761ACCEC63}.Release|x64.Build.0 = Release|x64
+		{18D0F16A-5278-34AA-9DDF-E01AA13EBD84}.Debug|x64.ActiveCfg = Debug|x64
+		{18D0F16A-5278-34AA-9DDF-E01AA13EBD84}.Release|x64.ActiveCfg = Release|x64
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {58103410-59C9-3881-87E8-43DC4B4CAD1C}
+	EndGlobalSection
+	GlobalSection(ExtensibilityAddIns) = postSolution
+	EndGlobalSection
+EndGlobal
